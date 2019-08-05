@@ -2,7 +2,7 @@ Welcome to the baekjoon wiki!
 
 The below is sample template.
 
-# (Problem title)
+# 문제 제목
 
 ## 문제 설명
 
